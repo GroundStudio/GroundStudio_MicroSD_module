@@ -2,9 +2,9 @@ GroundStudio microSD module
 ====================================
 ![microSD module REV0 2](https://github.com/GroundStudio/GroundStudio_MicroSD_module/assets/77836107/d5626d30-d906-4744-b182-bd1cdd23237f)
 
-Get it from [ardushop.ro](https://ardushop.ro/ro/home/2514-modul-microsd-groundstudio.html)
+Get it from [ardushop.ro](https://ardushop.ro/en/modules/1553-groundstudio-microsd-module-6427854023056.html)
 
-Explore all the GroundStudio products at [GroundStudio.ro](https://groundstudio.ro/)
+Explore all the GroundStudio products at [ardushop.ro](https://ardushop.ro/en/37-groundstudio)
 
 Description
 -------------------
